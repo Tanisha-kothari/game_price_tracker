@@ -2755,12 +2755,12 @@
     "2026-12-14": 224.0
   },
   "steam_304430": {
-    "2026-12-14": 110.0,
+    "2026-12-14": 1100.0,
     "__currency__": "INR",
     "__sales__": {
       "2026-12-14": {
-        "is_on_sale": true,
-        "discount_percent": 90
+        "is_on_sale": false,
+        "discount_percent": 0
       }
     }
   }
