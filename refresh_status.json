@@ -1,9 +1,9 @@
 {
-  "last_automatic_refresh": "2026-12-08T02:40:24.172453+00:00",
-  "next_scheduled_refresh": "2026-12-08T08:40:24.172466+00:00",
+  "last_automatic_refresh": "2026-12-14T08:28:42.392571+00:00",
+  "next_scheduled_refresh": "2026-12-14T14:28:42.392583+00:00",
   "status": "partial",
-  "games_checked": 30,
-  "successful_checks": 29,
+  "games_checked": 31,
+  "successful_checks": 30,
   "failed_checks": 1,
   "refresh_interval_hours": 6
 }
