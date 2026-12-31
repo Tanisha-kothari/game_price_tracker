@@ -187,28 +187,6 @@
     "custom_tags": []
   },
   {
-    "id": "epic_the-survivalists",
-    "game_id": "the-survivalists",
-    "name": "The Survivalists",
-    "store": "epic",
-    "url": "https://store.epicgames.com/p/the-survivalists",
-    "current_price": 1999.0,
-    "current_currency": "INR",
-    "original_price": 1999.0,
-    "discount_percent": 0,
-    "is_on_sale": false,
-    "sale_started": null,
-    "sale_last_seen": null,
-    "sale_end": null,
-    "lowest_price": 0.0,
-    "lowest_currency": "INR",
-    "last_checked": "2026-12-30",
-    "currency": "INR",
-    "cover_image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-hn0bd.png",
-    "store_tags": [],
-    "custom_tags": []
-  },
-  {
     "id": "epic_home",
     "game_id": "homeworld-remastered-collection",
     "name": "Homeworld Remastered Collection",
