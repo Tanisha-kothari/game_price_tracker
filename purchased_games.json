@@ -58,5 +58,15 @@
     "purchase_date": "2026-12-31",
     "purchase_price": 0.0,
     "currency": "INR"
+  },
+  {
+    "id": "purchased_the-survivalists_epic games_1798696399",
+    "title": "The Survivalists",
+    "store": "Epic Games",
+    "url": "https://store.epicgames.com/p/the-survivalists",
+    "cover": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-hn0bd.png",
+    "purchase_date": "2026-12-31",
+    "purchase_price": 0.0,
+    "currency": "INR"
   }
 ]
