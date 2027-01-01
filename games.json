@@ -730,5 +730,27 @@
       "Simulation"
     ],
     "custom_tags": []
+  },
+  {
+    "id": "epic_a5e62a84814f48c8932185f5a330e8e4",
+    "game_id": "dysmantle",
+    "name": "DYSMANTLE",
+    "store": "epic",
+    "url": "https://store.epicgames.com/p/a5e62a84814f48c8932185f5a330e8e4",
+    "current_price": null,
+    "current_currency": "INR",
+    "original_price": null,
+    "discount_percent": 0,
+    "is_on_sale": false,
+    "sale_started": null,
+    "sale_last_seen": null,
+    "sale_end": null,
+    "lowest_price": null,
+    "lowest_currency": "INR",
+    "last_checked": "2027-01-01",
+    "currency": "INR",
+    "cover_image": "",
+    "store_tags": [],
+    "custom_tags": []
   }
 ]
