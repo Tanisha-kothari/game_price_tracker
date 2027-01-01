@@ -5393,5 +5393,15 @@
         "discount_percent": 90
       }
     }
+  },
+  "steam_846770": {
+    "2027-01-01": 308.0,
+    "__currency__": "INR",
+    "__sales__": {
+      "2027-01-01": {
+        "is_on_sale": true,
+        "discount_percent": 65
+      }
+    }
   }
 }
